@@ -1,16 +1,29 @@
-## Hi there 👋
+# 👋 Hello there! I'm Satya
 
-<!--
-**satyaiitm/satyaiitm** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🚀 Data Analyst | Data Scientist | Machine Learning Enthusiast
+I love transforming raw data into insights that drive smarter decisions.
+Skilled in Python, Pandas, scikit-learn, SQL, and Power BI, I build data-driven solutions — from cleaning messy datasets to training predictive models.
+Always learning, experimenting, and sharing what I discover in data science and AI.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 📊 Focus Areas:
+
+* Data Cleaning & EDA
+
+* Machine Learning (Classification, Regression, Forecasting)
+
+* Data Visualization & Storytelling
+
+* Feature Engineering & Model Evaluation
+---
+### 🛠️ My Tech Stack
+
+| Category | Tools & Languages |
+| :--- | :--- |
+| **Languages** | Java, Python, HTML, CSS |
+| **Version Control** | Git, GitHub |
+| **IDEs / Tools** | VS Code |
+| **Databases** | [e.g., MySQL, PostgreSQL] |
+
+---
